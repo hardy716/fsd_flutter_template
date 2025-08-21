@@ -1,16 +1,98 @@
-# fsd_flutter_template
+# 🏗️ FSD Flutter Template
 
 Minimal Flutter Template with Feature-Sliced Design
 
-## Getting Started
+## ✨ Key Features
 
-This project is a starting point for a Flutter application.
+- 🎯 **Feature-Sliced Design** - Modular structure for maximum scalability
+- 🔥 **Multi-platform Support** - Supports all platforms: Android, iOS, Web, Desktop
+- 💡 **Code Quality Management** - Static analysis and code quality assurance through `flutter_lints`
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 📦 Framework
+- **Flutter** ^3.35.1
+- **Dart** ^3.9.0, **DevTools** ^2.48.0
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🔧 Development Tools
+- **flutter_lints** ^5.0.0 - Official Flutter lint rules
+- **flutter_test** - Widget and unit testing
+
+### ⚙️ Architecture
+- **Feature-Sliced Design (FSD)**
+
+## 🏗️ Project Structure
+
+```
+fsd_flutter_template/
+├── 📱 android/               # Android Platform
+├── 🍎 ios/                   # iOS Platform
+├── 🌐 web/                   # Web Platform
+├── 🖥️  linux/                # Linux Platform
+├── 🖥️  macos/                # macOS Platform
+├── 🖥️  windows/              # Windows Platform
+├── 📚 lib/                   # Main source code
+│   ├── 🚀 app/               # App-level (Routing, Theme...)
+│   ├── 🏢 entities/          # Business entities
+│   ├── ⭐ features/          # Feature modules (*single)
+│   ├── 📄 pages/             # Page components
+│   ├── 🔧 shared/            # Shared utilities and UI components
+│   ├── 🧩 widgets/           # Reusable widgets or meaningful UI components
+│   └── 🎯 main.dart          # App entry point
+├── 🧪 test/                  # Test files
+├── 📋 pubspec.yaml           # Dependencies and project configuration
+└── ⚙️  analysis_options.yaml # Code analysis configuration
+```
+
+## 🚀 Getting Started
+
+### 🪧 Install
+
+- [install](https://docs.flutter.dev/install)
+
+### 🔧 Environment Setup
+
+```bash
+# Check Flutter channel (stable recommended)
+flutter channel stable
+
+# Upgrade Flutter
+flutter upgrade
+
+# Update project dependencies
+flutter pub upgrade
+```
+
+### ▶️ Running the App
+
+```bash
+# Run in development mode (with Hot Reload)
+flutter run
+
+# Run on specific platform
+flutter run -d chrome          # Web
+flutter run -d macos           # macOS
+flutter run -d windows         # Windows
+flutter run -d linux           # Linux
+```
+
+## 🔍 Code Quality Management
+
+```bash
+# Run static analysis
+flutter analyze
+
+# Code formatting
+dart format .
+
+# Check lint rules
+dart analyze --fatal-infos
+```
+
+## 🔗 Flutter with FSD Examples...
+
+- [Flutter Counter App](https://github.com/hardy716/flutter_fsd_counter)
+
+## 📞 Contact
+
+- [hardy716](https://github.com/hardy716)
