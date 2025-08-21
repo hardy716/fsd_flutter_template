@@ -1,0 +1,23 @@
+name: fsd_flutter_template
+description: "Minimal Flutter Template with Feature-Sliced Design"
+publish_to: 'none'
+
+version: 1.0.0+1
+homepage: https://github.com/feature-sliced/awesome
+repository: https://github.com/hardy716/fsd_flutter_template
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
