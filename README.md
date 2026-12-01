@@ -93,6 +93,34 @@ dart analyze --fatal-infos
 
 - [Flutter Counter App](https://github.com/hardy716/flutter_fsd_counter)
 
+## 🧪 Bonus: Clean FSD for Flutter
+
+FSD maps cleanly onto Flutter, but a production app also needs state, DI, routing, and something
+that *stops* a bad import from landing. **Clean FSD** is my own opinionated take on that: FSD's
+vertical slice kept, FSD's layer depth dropped, and the dependency rule enforced by a test instead
+of by a code reviewer.
+
+| | Canonical FSD (this template) | Clean FSD |
+|---|---|---|
+| Layers | `app` `pages` `widgets` `features` `entities` `shared` | `app` `pages` `features` `shared` |
+| Slice internals | `ui` `model` `api` `lib` segments | `data` `domain` `presentation` |
+| Dependency rule | a convention, held by review | a test that fails the build |
+| Batteries | none, by design | Riverpod codegen, `go_router`, the architecture test |
+
+`entities/` and `widgets/` are the two layers that go. An entity layer is read-only by definition,
+which forces a feature's reads and writes into separate slices; dropping it lets one slice own its
+whole lifecycle. A `widgets/` layer holds cross-feature UI that depends on no feature — which is
+what `shared/ui/` already is.
+
+**It is a derivative, not canonical FSD.** If you want the canonical structure, stay in this
+template — that is what it is for.
+
+- 🧱 **[flutter_clean_fsd_template](https://github.com/hardy716/flutter_clean_fsd_template)** — the
+  Clean FSD template
+- 🔁 **[its counter example](https://github.com/hardy716/flutter_clean_fsd_template/tree/master/example/counter)**
+  — [flutter_fsd_counter](https://github.com/hardy716/flutter_fsd_counter) rebuilt on those four
+  layers, same UI and same behaviour, so the two can be read side by side
+
 ## 📞 Contact
 
 - [hardy716](https://github.com/hardy716)
