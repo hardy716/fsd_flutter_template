@@ -11,11 +11,12 @@ Minimal Flutter Template with Feature-Sliced Design
 ## 🛠️ Tech Stack
 
 ### 📦 Framework
-- **Flutter** ^3.35.1
-- **Dart** ^3.9.0, **DevTools** ^2.48.0
+- **Flutter** 3.50.1 (stable)
+- **Dart** 3.14.0, **DevTools** 2.61.0
+- **material_ui** ^1.12.0 - `package:flutter/material.dart` is deprecated after Flutter 3.47
 
 ### 🔧 Development Tools
-- **flutter_lints** ^5.0.0 - Official Flutter lint rules
+- **flutter_lints** ^6.0.0 - Official Flutter lint rules
 - **flutter_test** - Widget and unit testing
 
 ### ⚙️ Architecture
