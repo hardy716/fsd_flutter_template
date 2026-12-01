@@ -7,17 +7,21 @@ homepage: https://github.com/feature-sliced/awesome
 repository: https://github.com/hardy716/fsd_flutter_template
 
 environment:
-  sdk: ^3.8.1
+  sdk: ^3.14.0
 
 dependencies:
   flutter:
     sdk: flutter
 
+  # package:flutter/material.dart is deprecated after Flutter 3.47 in favour of
+  # this package; `flutter create` on 3.50 declares it the same way.
+  material_ui: ^1.12.0
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
